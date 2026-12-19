@@ -28,7 +28,7 @@ logging.basicConfig(level=logging.INFO)
 # 2. ПУТИ И БАЗА ДАННЫХ
 # Папка, где лежит сам файл bot.py (например, e:\monetka)
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-IMAGES_DIR = os.path.join(BASE_DIR, "images")
+IMAGES_DIR = BASE_DIR
 DB_PATH = os.path.join(BASE_DIR, "bot_database.db")
 
 conn = sqlite3.connect(DB_PATH, check_same_thread=False)
